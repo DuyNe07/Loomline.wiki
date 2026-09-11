@@ -1,0 +1,1 @@
+Loomline · tài liệu v1.0 (10/09/2026) · sinh từ bộ file dự án bằng `tools/github-bootstrap` · định danh đã mask · [Project](https://github.com/users/DuyNe07/projects/4) · [Milestones](https://github.com/DuyNe07/Loomline/milestones)
