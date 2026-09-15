@@ -18,6 +18,7 @@ Wiki này là bản đọc được trên web của bộ tài liệu dự án (T
 | dim/fct gold, luật MERGE vào serve | [[Mapping-3-Gold]] · [[Mapping-4-Serve]] |
 | Nhìn xuyên tầng một trang | [[Mapping-0-Xuyen-tang]] |
 | Kiến trúc, hạ tầng k8s, LoomlineDW | [[Ky-thuat-1-Tong-quan]] · [[Ky-thuat-2-Kien-truc]] · [[Ky-thuat-3-Ha-tang]] |
+| Dựng cụm: Docker Engine + kind trong WSL2 | [[Runtime-k8s-tren-WSL2]] |
 | Landing, bronze diff, dbt, Airflow, selvedge, audit | [[Ky-thuat-4-Dich-vu-du-lieu]] |
 | CI/CD, nhánh, PR | [[Ky-thuat-5-CICD]] · [[Quy-trinh-nhanh-va-PR]] |
 | Scale ×20, KEDA, runbook | [[Ky-thuat-6-Scale-Van-hanh]] |

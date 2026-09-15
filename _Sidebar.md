@@ -21,6 +21,7 @@
 - [[1. Tổng quan|Ky-thuat-1-Tong-quan]]
 - [[2. Kiến trúc|Ky-thuat-2-Kien-truc]]
 - [[3. Hạ tầng|Ky-thuat-3-Ha-tang]]
+- [[3b. Runtime WSL2 + kind|Runtime-k8s-tren-WSL2]]
 - [[4. Dịch vụ dữ liệu|Ky-thuat-4-Dich-vu-du-lieu]]
 - [[5. CI/CD|Ky-thuat-5-CICD]]
 - [[6. Scale & vận hành|Ky-thuat-6-Scale-Van-hanh]]

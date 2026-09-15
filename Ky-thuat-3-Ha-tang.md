@@ -2,6 +2,8 @@
 
 # 3. Hạ tầng
 
+> ⚠️ **Cập nhật 11/09/2026 — bỏ Docker Desktop.** Runtime là **Docker Engine cài trong WSL2 Ubuntu + kind** (cụm `loomline`, context `kind-loomline`). Mọi chỗ trong mục này nói Docker Desktop, Settings → Kubernetes, context `docker-desktop` hay `host.docker.internal` đều được thay bằng [[Runtime-k8s-tren-WSL2]]; phần còn lại (mssql StatefulSet, Airflow Helm, KEDA, Argo CD, tài nguyên) giữ nguyên.
+
 ## 3.1. Máy và môi trường
 
 | **Thành phần** | **Giá trị / phiên bản** | **Ghi chú** |

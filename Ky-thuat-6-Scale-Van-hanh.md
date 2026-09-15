@@ -19,7 +19,7 @@ Quan sát bằng kubectl -n loomline get hpa và biểu đồ số worker theo t
 | Columnstore + partition | Clustered columnstore cho bronze history; filtered index _is_current = 1; partition theo tháng | Kích thước đĩa; thời gian truy vấn as-of | 4 |
 | dbt threads | 4 → 16 | Tổng thời gian dbt build; số model chạy song song | 4 |
 | Type 4 ở bronze | Tách bronze_current + bronze_history khi phiên bản > 10 triệu | Thời gian diff trước/sau | phase 2 |
-| KubernetesExecutor, kind đa node | So sánh executor; node mất | Độ trễ khởi động task; hành vi khi mất node | phase 2 |
+| KubernetesExecutor, kind đa node (kind đã dùng từ tuần 0, phase 2 chỉ thêm node) | So sánh executor; node mất | Độ trễ khởi động task; hành vi khi mất node | phase 2 |
 
 Điều kiện xong của chương trong 4 tuần: land + diff 20 triệu dòng dưới 15 phút, daily end-to-end dưới 40 phút, và một trang docs/measurements/ ghi số đo trước/sau từng đòn bẩy.
 

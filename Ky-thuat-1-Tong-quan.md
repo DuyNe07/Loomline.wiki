@@ -51,7 +51,7 @@ Không đụng LNK_PROD (linked server tới prod ERP). Độ tươi của dữ 
 | OC đang theo dõi trong TCTNA | 766 OC · 17.618 step · 32.960 detail | Tập parity cho tuần 2 và 3. |
 | Round sync .NET hiện tại | ≈52 giây cho ≤25 OC; campaign 766 OC ≈24 phút | Mốc so sánh cho daily end-to-end (< 20 phút). |
 | Cách nguồn ghi | Update tại chỗ là chủ đạo; xoá cứng phổ biến; ModifiedDate không tin tuyệt đối; không CDC/rowversion | Bắt buộc snapshot + diff hash theo khoá tự nhiên. |
-| Máy | i9-14900KF 24 lõi, 128 GB RAM, ~290 GB trống, Windows 11 + Docker Desktop + WSL2 | Đủ cho cụm một node kèm mssql, Airflow, KEDA và tải ×20. |
+| Máy | i9-14900KF 24 lõi, 128 GB RAM, ~290 GB trống, Windows 11 + WSL2 Ubuntu (Docker Engine + kind — [[Runtime-k8s-tren-WSL2]]) | Đủ cho cụm một node kèm mssql, Airflow, KEDA và tải ×20. |
 
 
 ---
